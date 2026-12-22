@@ -304,6 +304,10 @@ def draw():
     ellipse(676, 782, 50, 27, CAT)                   # paw gripping scanner
     for dx in (-24, 0, 24):
         line(676+dx, 766, 676+dx, 790, 6, CAT_D)
+    # scanner beep sparkles where the beam lands
+    for (sx, sy) in [(548, 778), (664, 772), (606, 756)]:
+        line(sx - 12, sy, sx + 12, sy, 6, RED)
+        line(sx, sy - 12, sx, sy + 12, 6, RED)
     # tuna can being scanned
     rrect(560, 792, 96, 60, 10, C("#3E7CB1"))
     ellipse(608, 792, 48, 13, C("#D7E6F0"))
